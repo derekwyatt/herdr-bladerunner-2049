@@ -1,0 +1,13 @@
+{
+  "global": {
+    "f11": "fullscreen.toggle",
+    "ctrl-shift-y": "mod.open:space-swap",
+    "alt-shift-m": "mod.open:timeline-toggle"
+  },
+  "layout:BladeRunner-2049": {
+    "ctrl-shift-m": "bladerunner2-header.markdown",
+    "ctrl-shift-b": "bladerunner2-header.index",
+    "ctrl-shift-a": "bladerunner2-header.lapd",
+    "ctrl-shift-d": "bladerunner2-header.dock"
+  }
+}
